@@ -125,4 +125,4 @@ url-shortner/
 ## Notes
 - H2 database is in-memory: data will be lost on app restart. For persistence, switch to file-based H2 or PostgreSQL.
 - Redis coordination is optional, recommended for multi-instance deployments.
-- Lombok is used for boilerplate reduction (@Data annotations). Ensure annotation processing is enabled in your IDE.
+- Lombok is used for boilerplate reduction (`@Data` annotations). Ensure annotation processing is enabled in your IDE.
