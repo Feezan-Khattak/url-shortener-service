@@ -1,0 +1,4 @@
+lib\idgen\RedisWorkerIdProvider.class
+lib\idgen\InMemoryWorkerIdProvider.class
+lib\idgen\SnowflakeIdGenerator.class
+lib\idgen\WorkerIdProvider.class
